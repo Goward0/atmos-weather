@@ -8,7 +8,7 @@ A clean, real-time weather application built with vanilla HTML, CSS, and JavaScr
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
-![Atmos screenshot](assets/screenshot.png) 
+![Atmos screenshot](assets/Screenshot.png) 
 
 ---
 
